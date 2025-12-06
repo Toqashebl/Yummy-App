@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="shortcut icon" href="../images/logo.png" type="image/x-icon" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+</head>
+<body class="bg-black ">
+   <div class="load hidden">
+    <div class="loading-page grid">
+      <span class="loader"></span>
+   </div>
+   </div>
+  <div class="fixed top-0 bottom-0 z-50">
+ <aside class="flex flex-row h-screen z-50">
+
+    <!-- Links -->
+    <nav class="hidden side-links space-y-6  w-60 z-30 p-8 text-white  bg-[#0d0d0d] border-r border-gray-800 shadow-lg whitespace-nowrap">
+  <a id="searching" class="sideLink cursor-pointer">Search</a>
+  <a id="cat" class="sideLink active cursor-pointer">Categories</a>
+  <a id="area" class="sideLink cursor-pointer">Area</a>
+  <a id="Ingredients" class="sideLink cursor-pointer">Ingredients</a>
+  <a id="contact" class="sideLink cursor-pointer">Contact Us</a>
+  
+    <!-- Social icons -->
+    <div class="mt-auto mb-4 flex space-x-4 text-xl text-white pt-32">
+<i class=" fa-brands fa-facebook  hover:text-yellow-300 transition duration-200 cursor-pointer"></i>
+<i class="fa-brands fa-twitter  hover:text-yellow-300 transition duration-200 cursor-pointer"></i>
+<i class="fa-solid fa-globe  hover:text-yellow-300 transition duration-200 cursor-pointer"></i>
+    </div>
+
+    <!-- Footer -->
+    <p class="text-white text-sm">
+      Copyright ©️ 2019 All <br> Rights Reserved.
+    </p>
+</nav>
+
+
+
+    <div class=" flex flex-col justify-between py-4 text-center px-2 bg-white text-black">
+            <img class="w-14" src="../images/logo.png" alt="" srcset="">
+            <i class=" closeBtn fa-solid fa-align-justify fa-2x cursor-pointer"></i>
+            <div class="flex flex-col">
+                <i class="fa-solid fa-globe d-block m-1 cursor-pointer"></i>
+                <i class="fa-solid fa-share-nodes m-1 cursor-pointer"></i>
+            </div>
+        </div>
+
+</aside>
+  </div>
+     
+    
+
+<section  class="container  mx-auto w-[75%] p-5  ">
+<div id="search" class="flex justify-center align-content-center gap-4 py-2 w-[100%] ">
+        <!-- <div >
+            <input id="searchName" class="bg-transparent  block w-[30rem] fs-[1rem] fw-[400] line-clamp-[1.5] border-[1px] border-solid border-[#ced4da] rounded-[.375rem] py-[7px] px-[6px]  text-white focus:outline-none focus:border-[#ced4da] focus:shadow-blue-400/30 
+            focus:shadow-lg transition" type="text" placeholder="Search By Name">
+        </div>
+        <div >
+            <input id="searchLetter" maxlength="1" class="bg-transparent  block w-[30rem] fs-[1rem] fw-[400] line-clamp-[1.5] border-[1px] border-solid border-[#ced4da] rounded-[.375rem] py-[7px] px-[6px]  text-white focus:outline-none focus:border-[#ced4da] focus:shadow-blue-400/30 focus:shadow-lg transition" type="text" placeholder="Search By First Letter">
+        </div> -->
+    </div>
+    
+</section>
+<!-- category section -->
+ <section  class="container mx-auto ">
+  <div id="rowData" class="rowdata">
+   
+  </div>
+
+ </section>
+
+ <!-- Area section -->
+  
+
+ <!-- Area Meals -->
+
+<section class="container mx-auto text-white px-24 ">
+            <div class="md:flex sm:flex-col md:flex-row space-x-8 py-3  " id="recipe">
+    <!-- <div class="lg:w-1/3 md:w-1/3 sm:w-[100%] ">
+                <img class="w-100 rounded-md" src="https://www.themealdb.com/images/media/meals/o2cd4r1764113576.jpg" alt="">
+                    <h2 class="text-lg">Algerian Carrots</h2>
+            </div>
+            <div class="lg:w-2/3 md:w-2/3 sm:w-[100%]">
+                <h2 class="text-3xl">Instructions</h2>
+                <p>Place a steamer insert into a saucepan, and fill with 1 1/2 cups of water, or just below the bottom of the steamer. Cover, and bring the water to a boil over high heat. Add the sliced carrots, reduce the heat to medium, and cover the pan again. Steam until tender but not mushy, 4 to 6 minutes depending on the thickness of the slices. Reserve 1/2 cup of the cooking liquid.
+
+Heat the olive oil in a skillet over medium heat. Reduce the heat to low and stir in the salt, pepper, cinnamon, cumin, garlic, and thyme. Cook the spices and garlic, stirring frequently, until fragrant, about 10 minutes. Add the 1/2 cup reserved cooking liquid and the bay leaf, cover, and simmer for 20 minutes.
+
+Stir in the carrots, tossing well to coat with the spice mixture, and cook until heated through, about 2 to 3 minutes. Sprinkle with lemon juice and remove the bay leaf before serving.</p>
+<br>
+                <h3 class="text-xl"><span class="font-bold ">Area : </span>Algerian</h3>
+                <h3 class="text-xl"><span class="font-bold ">Category : </span>Side</h3>
+                <h3 class="font-bold text-xl">Recipes :</h3>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 pt-2 gap-3">
+          
+          <span class="bg-[#cff4fc] text-sm text-[#055160] py-2 px-3 rounded-md text-center border border-[#b6effb] ">
+            1 1/2 cup Water
+          </span>
+          <span class="bg-[#cff4fc] text-sm text-[#055160] py-2 px-3 rounded-md text-center border border-[#b6effb] ">
+            2 Lbs Carrots
+          </span>
+          <span class="bg-[#cff4fc] text-sm text-[#055160] py-2 px-3 rounded-md text-center border border-[#b6effb] ">
+            5 tablespoons Olive Oil
+          </span>
+          <span class="bg-[#cff4fc] text-sm text-[#055160] py-2 px-3 rounded-md text-center border border-[#b6effb] ">
+            1 tsp Salt
+          </span>
+          <span class="bg-[#cff4fc] text-sm text-[#055160] py-2 px-3 rounded-md text-center border border-[#b6effb] ">
+            1/2 teaspoon Black Pepper
+          </span>
+        </div>
+
+                <h3 class="mb-3 text-xl">Tags :</h3>
+
+                <a target="_blank" href="https://www.allrecipes.com/recipe/99244/algerian-carrots/" class="bg-green-700 text-md text-white py-2 px-3 rounded-md text-center hover:bg-green-800 transition-[0.5s]">Source</a>
+                <a target="_blank" href="https://www.youtube.com/watch?v=mF2ND56szUQ" class="bg-red-600 text-md text-white py-2 px-3 rounded-md text-center hover:bg-red-800 transition-[0.5s]">Youtube</a>
+            </div> -->
+          </div>
+</section>
+
+ <section id="form" class="glass container mx-auto px-20 text-gray-300  pt-3 ">
+      
+    </section>
+
+
+
+
+
+
+    <script src="./JS/jquery-3.7.1.min.js"></script>
+    <script src="./JS/main.js"></script>
+</body>
+</html>
